@@ -27,7 +27,7 @@ This list was generated from this page: http://tuxnes.sourceforge.net/nesmapper.
 |Lunar Ball                    | 16k  | 8k  |       V   |    ---- (0)
 |Macross                       | 16k  | 8k  |       V   |    ---- (0)
 |Mappy                         | 16k  | 8k  |       V   |    ---- (0)
-|Mario Bros                    | 16k  | 8k  |       V   |    ---- (0)
+|~~Mario Bros~~                    | ~~16k~~  | ~~8k~~  |       ~~V~~   | ~~   ---- (0)~~
 |Millipede                     | 16k  | 8k  |       H   |    ---- (0)
 |Ninja Kun                     | 16k  | 8k  |       V   |    ---- (0)
 |Nuts and Milk                 | 16k  | 8k  |       H   |    ---- (0)
@@ -53,7 +53,7 @@ This list was generated from this page: http://tuxnes.sourceforge.net/nesmapper.
 |Yo Nin Uti Majyan             | 16k  | 8k  |       V   |    ---- (0)
 |Zippy Race                    | 16k  | 8k  |       V   |    ---- (0)
 |10 Yard Fight                 | 32k  | 8k  |       H   |    ---- (0)
-|1942 (J)                      | 32k  | 8k  |       H   |    ---- (0)
+|~~1942 (J)~~                      | ~~32k~~  | ~~8k~~  |       ~~H~~   | ~~   ---- (0)~~
 |76 In 1 Menu                  | 32k  | 0k  |       H   |    ---- (0)
 |Arkanoid                      | 32k  | 8k  |       V   |    ---- (0)
 |Astro Robo Sasa               | 32k  | 8k  |       V   |    ---- (0)
