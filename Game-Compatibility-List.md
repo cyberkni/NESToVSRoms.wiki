@@ -3,7 +3,7 @@ NES Roms on Uni/Dualsystem Compatibility List
 So far 16/8 and 32/16 games with vertical mirroring seem to work.
 
 | ROM Name| Testing in MAME| Testing on actual hardware |
-|-|-|-|
+|----|-----|-----|
 10-Yard Fight (J).nes  |  Did not start |
 10-Yard Fight (U).nes  |  Works |
 4 Nin Uchi Mahjong (J).nes  |  Did not start |
